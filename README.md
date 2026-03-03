@@ -94,3 +94,7 @@ In vendor mode, it also prints:
 - Some entries may have no detectable size due to permissions, missing paths, or metadata-only registry records.
 - Hidden scans and vendor scans can take significantly longer on large systems.
 - Run in a terminal with UTF-8 support for best block-character rendering.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
